@@ -18,11 +18,11 @@ I simulated a transfer from HR to Finance. I updated her profile, removed her HR
 
 ## Authentication and monitoring
 
-I registered authentication methods using Microsoft Authenticator and reviewed sign in activity and authentication details in Entra ID. I learned how these records help administrators understand authentication activity. Registration alone does not establish that MFA is enforced for every sign in.
+I registered authentication methods using Microsoft Authenticator and reviewed sign in activity and authentication details in Entra ID. I learned how these records help administrators understand authentication activity. I reviewed the authentication details of a successful sign in using an OATH verification code, as well as an earlier event requiring MFA. These records helped me distinguish registration from actual authentication.
 
 ## PowerShell
 
-I set up Microsoft Graph PowerShell and worked with scripting for identity administration. This helped me understand how repetitive identity tasks can be supported through the command line. I am not claiming a fully automated production lifecycle workflow.
+I set up Microsoft Graph PowerShell and worked with scripting for identity administration. This helped me understand how repetitive identity tasks can be supported through the command line. I prepared an access verification and CSV reporting script as a next step. I have not verified the full script execution yet.
 
 ## Employee offboarding
 
@@ -32,7 +32,7 @@ The administrative actions were verified in the portal. A separate blocked sign 
 
 ## Evidence
 
-The following screenshots show selected stages of the lab. Images are cropped to limit exposure of personal and tenant identifiers.
+I included selected screenshots below. The [complete evidence walkthrough](screenshots/README.md) contains 25 screenshots, organized by onboarding, department transfer, authentication and monitoring, PowerShell setup, and offboarding. Images are cropped or redacted to protect personal information and directory identifiers.
 
 ### Previous group membership removed
 
