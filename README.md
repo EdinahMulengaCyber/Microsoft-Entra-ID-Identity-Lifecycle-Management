@@ -6,7 +6,7 @@ I built this lab to understand how organizations manage employee access from the
 
 ## Tools
 
-Microsoft Entra ID, Azure Portal, Microsoft Authenticator, Microsoft Graph PowerShell, security groups, enterprise applications, sign in logs and audit logs.
+Microsoft Entra ID, Azure Portal, an authenticator app, Microsoft Graph PowerShell, security groups, enterprise applications, sign-in logs and audit logs.
 
 ## Employee onboarding
 
@@ -18,7 +18,7 @@ I simulated a transfer from HR to Finance. I updated her profile, removed her HR
 
 ## Authentication and monitoring
 
-I registered authentication methods using Microsoft Authenticator and reviewed sign in activity and authentication details in Entra ID. I learned how these records help administrators understand authentication activity. I reviewed the authentication details of a successful sign in using an OATH verification code, as well as an earlier event requiring MFA. These records helped me distinguish registration from actual authentication.
+I registered a software OATH authentication method and reviewed sign-in activity and authentication details in Entra ID. I learned how these records help administrators understand authentication activity. I reviewed the authentication details of a successful sign-in using an OATH verification code, as well as an earlier event requiring MFA. These records helped me distinguish registration from actual authentication.
 
 ## PowerShell
 
@@ -26,9 +26,9 @@ I set up Microsoft Graph PowerShell and worked with scripting for identity admin
 
 ## Employee offboarding
 
-When Maya left the fictional organization, I disabled her account, revoked her sign in sessions, removed her security group memberships and removed her enterprise application assignment. I retained the disabled account and reviewed audit logs to confirm successful administrative changes.
+When Maya left the fictional organization, I disabled her account, revoked her sign-in sessions, removed her security group memberships and removed her enterprise application assignment. I retained the disabled account and reviewed audit logs to confirm successful administrative changes.
 
-The administrative actions were verified in the portal. A separate blocked sign in test was not documented.
+The administrative actions were verified in the portal. A separate blocked sign-in test was not documented.
 
 ## Evidence
 
